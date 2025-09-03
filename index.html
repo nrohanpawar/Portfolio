@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rohan Pawar - Cybersecurity & Digital Forensics Expert</title>
+    <meta name="description" content="Rohan Pawar - Digital Forensics & Incident Response Analyst with 8 years of experience in threat hunting, malware analysis, and cybersecurity.">
+    <meta name="keywords" content="Rohan Pawar, cybersecurity, digital forensics, incident response, threat hunting, malware analysis, DFIR">
+    <meta property="og:title" content="Rohan Pawar - Cybersecurity & Digital Forensics Expert">
+    <meta property="og:description" content="Digital Forensics & Incident Response Analyst with 8 years of experience in threat hunting, malware analysis, and cybersecurity.">
+    <meta name="twitter:title" content="Rohan Pawar - Cybersecurity & Digital Forensics Expert">
+    <meta name="twitter:description" content="Digital Forensics & Incident Response Analyst with 8 years of experience in threat hunting, malware analysis, and cybersecurity.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <!-- Predefined Tailwind CSS, use it as needed, or update base on your -->
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #00D9FF;
+            --secondary-color: #1A1A1A;
+            --accent-color: #00FFAA;
+            --text-primary: #FFFFFF;
+            --text-secondary: #B0B0B0;
+            --bg-gradient-start: #0A0A0A;
+            --bg-gradient-end: #1A1A1A;
+            --cyber-blue: #00D9FF;
+            --cyber-green: #00FFAA;
+            --cyber-red: #FF3B30;
+            --section-hero: #0A0A0A;
+            --section-about: #111111;
+            --section-skills: #0A0A0A;
+            --section-contact: #111111;
+            --card-bg: #1A1A1A;
+            --border-color: #333333;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', 'SF Mono', 'Monaco', 'Cascadia Code', monospace;
+            background: linear-gradient(135deg, var(--bg-gradient-start), var(--bg-gradient-end));
+            color: var(--text-primary);
+        }
+        
+        h1, h2, h3 {
+            color: var(--text-primary);
+        }
+        
+        p {
+            color: var(--text-secondary);
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-black px-6 py-3 rounded-lg font-medium transition-all duration-300 hover:bg-[var(--accent-color)] hover:scale-105 border border-[var(--primary-color)];
+        }
+        
+        .card-hover {
+            @apply transition-all duration-300 hover:scale-105 hover:shadow-2xl;
+        }
+        
+        .card-hover:hover {
+            box-shadow: 0 25px 50px -12px rgba(0, 217, 255, 0.2);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .cyber-card {
+            @apply bg-[var(--card-bg)] border border-[var(--border-color)] rounded-lg p-6 transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg;
+        }
+        
+        .cyber-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 217, 255, 0.1), 0 4px 6px -2px rgba(0, 217, 255, 0.05);
+        }
+        
+        .cyber-glow {
+            box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+        }
+    }
+
+    @layer utilities {
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .floating-circle {
+            @apply absolute rounded-full opacity-20 animate-pulse;
+        }
+        
+        .cute-circle {
+            @apply w-16 h-16 rounded-full flex items-center justify-center text-2xl shadow-lg;
+        }
+        
+        .emoji-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+    }
+    </style>
+
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Projects.js"></script>
+    <script type="text/babel" src="components/Skills.js"></script>
+    <script type="text/babel" src="components/Contact.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>

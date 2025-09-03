@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fiona's Portfolio - Pink Theme</title>
+    <meta name="description" content="Welcome to Fiona's universe! I'm an ENFJ idealist, creator, and lifelong learner passionate about making the world better.">
+    <meta name="keywords" content="Fiona, portfolio, ENFJ, creator, idealist, designer, developer">
+    <meta property="og:title" content="Fiona's Portfolio - Pink Theme">
+    <meta property="og:description" content="Welcome to Fiona's universe! I'm an ENFJ idealist, creator, and lifelong learner passionate about making the world better.">
+    <meta name="twitter:title" content="Fiona's Portfolio - Pink Theme">
+    <meta name="twitter:description" content="Welcome to Fiona's universe! I'm an ENFJ idealist, creator, and lifelong learner passionate about making the world better.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #EC4899;
+            --secondary-color: #FCE7F3;
+            --accent-color: #F97316;
+            --text-primary: #881337;
+            --text-secondary: #4B5563;
+            --bg-gradient-start: #FFFBFF;
+            --bg-gradient-end: #FEF7F7;
+            --cute-pink: #FF69B4;
+            --cute-yellow: #FFE135;
+            --cute-mint: #98FB98;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, var(--bg-gradient-start), var(--bg-gradient-end));
+        }
+        
+        h1, h2, h3 {
+            color: var(--text-primary);
+        }
+        
+        p {
+            color: var(--text-secondary);
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:bg-[var(--accent-color)] hover:scale-110 shadow-xl;
+        }
+        
+        .card-hover {
+            @apply transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:rotate-1;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    }
+    </style>
+
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/PinkHeader.js"></script>
+    <script type="text/babel" src="components/PinkHero.js"></script>
+    <script type="text/babel" src="components/PinkAbout.js"></script>
+    <script type="text/babel" src="components/PinkSkills.js"></script>
+    <script type="text/babel" src="components/PinkContact.js"></script>
+    <script type="text/babel" src="pink-app.js"></script>
+</body>
+</html>
